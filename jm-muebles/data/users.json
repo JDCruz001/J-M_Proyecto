@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Carlos Rodríguez",
+    "email": "carlos@email.com",
+    "role": "cliente",
+    "joined": "2025-01-15",
+    "orders": 3,
+    "totalSpent": 2850000,
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "María González",
+    "email": "maria@email.com",
+    "role": "cliente",
+    "joined": "2025-02-20",
+    "orders": 1,
+    "totalSpent": 980000,
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Andrés Pérez",
+    "email": "andres@email.com",
+    "role": "cliente",
+    "joined": "2025-03-10",
+    "orders": 5,
+    "totalSpent": 6750000,
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Laura Martínez",
+    "email": "laura@email.com",
+    "role": "vip",
+    "joined": "2025-01-05",
+    "orders": 8,
+    "totalSpent": 12400000,
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Jorge Herrera",
+    "email": "jorge@email.com",
+    "role": "cliente",
+    "joined": "2025-04-02",
+    "orders": 2,
+    "totalSpent": 1730000,
+    "active": false
+  }
+]

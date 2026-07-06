@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "name": "Sofá Bogotá Premium",
+    "category": "sofas",
+    "price": 1850000,
+    "oldPrice": 2200000,
+    "material": "tela",
+    "style": "moderno",
+    "emoji": "🛋️",
+    "image": "assets/img/SofaBogota_premium.png",
+    "badge": "promo",
+    "desc": "Sofá 3 puestos en tela premium con estructura de madera sólida. Ideal para salas elegantes y espacios amplios.",
+    "specs": {
+      "Dimensiones": "220 × 90 × 85 cm",
+      "Material": "Tela antimanchas",
+      "Estructura": "Madera de pino",
+      "Garantía": "2 años"
+    },
+    "featured": true,
+    "stock": 5,
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "Colchón Sueño Dorado",
+    "category": "colchones",
+    "price": 980000,
+    "oldPrice": null,
+    "material": "espuma",
+    "style": "clasico",
+    "emoji": "🛏️",
+    "image": "assets/img/colchonesSueño_Dorado.png",
+    "badge": "bestseller",
+    "desc": "Colchón ortopédico de alta densidad certificado INVIMA. Ideal para un descanso reparador y profundo.",
+    "specs": {
+      "Dimensiones": "140 × 190 × 25 cm",
+      "Material": "Espuma HR-40",
+      "Cubierta": "Tela jacquard",
+      "Garantía": "5 años"
+    },
+    "featured": true,
+    "stock": 12,
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "Mesa Comedor Roble",
+    "category": "mesas",
+    "price": 750000,
+    "oldPrice": null,
+    "material": "madera",
+    "style": "rustico",
+    "emoji": "🪵",
+    "image": "assets/img/Mesa Comedor Roble.png",
+    "badge": "new",
+    "desc": "Mesa de comedor para 6 personas en roble macizo natural. Acabado en cera natural premium.",
+    "specs": {
+      "Dimensiones": "160 × 90 × 76 cm",
+      "Material": "Roble macizo",
+      "Acabado": "Cera natural",
+      "Garantía": "3 años"
+    },
+    "featured": true,
+    "stock": 3,
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "Silla Ejecutiva Comfort",
+    "category": "sillas",
+    "price": 320000,
+    "oldPrice": 380000,
+    "material": "cuero",
+    "style": "moderno",
+    "emoji": "💺",
+    "image": "assets/img/Silla Ejecutiva Comfort.png",
+    "badge": "promo",
+    "desc": "Silla ergonómica con soporte lumbar ajustable, base de aluminio y tapizado en cuero ecológico premium.",
+    "specs": {
+      "Dimensiones": "60 × 60 × 120 cm",
+      "Material": "Cuero ecológico",
+      "Base": "Aluminio pulido",
+      "Garantía": "1 año"
+    },
+    "featured": true,
+    "stock": 20,
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "Cama Matrimonial Barcelona",
+    "category": "camas",
+    "price": 1200000,
+    "oldPrice": null,
+    "material": "madera",
+    "style": "moderno",
+    "emoji": "🛌",
+    "image": "assets/img/Cama Matrimonial Barcelona.png",
+    "badge": null,
+    "desc": "Cama matrimonial con cabecero tapizado en velvet. Diseño elegante para dormitorios modernos.",
+    "specs": {
+      "Medida": "150 × 200 cm",
+      "Material": "MDF + tela velvet",
+      "Cabecero": "Tapizado acolchado",
+      "Garantía": "2 años"
+    },
+    "featured": false,
+    "stock": 7,
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "Escritorio Home Office",
+    "category": "escritorios",
+    "price": 450000,
+    "oldPrice": null,
+    "material": "madera",
+    "style": "minimalista",
+    "emoji": "🖥️",
+    "image": "assets/img/Escritorio Home Office.png",
+    "badge": "new",
+    "desc": "Escritorio minimalista para trabajo en casa. Dos cajones y gestión de cables integrada.",
+    "specs": {
+      "Dimensiones": "120 × 60 × 75 cm",
+      "Material": "MDF melamínico",
+      "Cajones": "2 unidades",
+      "Garantía": "1 año"
+    },
+    "featured": false,
+    "stock": 9,
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "Sofá Cama Versátil",
+    "category": "sofas",
+    "price": 1100000,
+    "oldPrice": 1350000,
+    "material": "tela",
+    "style": "moderno",
+    "emoji": "🛋️",
+    "image": "assets/img/Sofa Cama versátil.png",
+    "badge": "promo",
+    "desc": "Sofá cama 2 en 1. Sistema plegable clic-clac en segundos. Perfecto para espacios pequeños.",
+    "specs": {
+      "Dimensiones": "200 × 80 × 85 cm",
+      "Material": "Tela microfibra",
+      "Mecanismo": "Clic-clac",
+      "Garantía": "1 año"
+    },
+    "featured": false,
+    "stock": 4,
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "Estantería Industrial",
+    "category": "estanterias",
+    "price": 280000,
+    "oldPrice": null,
+    "material": "metal",
+    "style": "industrial",
+    "emoji": "📚",
+    "image": "assets/img/Estantería Industrial.png",
+    "badge": null,
+    "desc": "Estantería de madera y metal estilo industrial. Perfecta para salas, estudios y oficinas.",
+    "specs": {
+      "Dimensiones": "80 × 30 × 180 cm",
+      "Material": "Madera + hierro",
+      "Niveles": "5 estantes",
+      "Garantía": "1 año"
+    },
+    "featured": false,
+    "stock": 15,
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "Mesa Centro Moderna",
+    "category": "mesas",
+    "price": 395000,
+    "oldPrice": 450000,
+    "material": "madera",
+    "style": "moderno",
+    "emoji": "🪵",
+    "image": "assets/img/Mesa Centro Moderna.png",
+    "badge": "promo",
+    "desc": "Mesa de centro con vidrio templado de 10mm y base de madera. Elegancia minimalista garantizada.",
+    "specs": {
+      "Dimensiones": "100 × 60 × 42 cm",
+      "Material": "Vidrio + madera",
+      "Grosor vidrio": "10 mm",
+      "Garantía": "1 año"
+    },
+    "featured": true,
+    "stock": 8,
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Colchón Memory Foam Plus",
+    "category": "colchones",
+    "price": 1450000,
+    "oldPrice": null,
+    "material": "espuma",
+    "style": "moderno",
+    "emoji": "💤",
+    "image": "assets/img/Colchón Memory Foam Plus.png",
+    "badge": "bestseller",
+    "desc": "Colchón de memory foam de alta gama que se adapta perfectamente a la forma del cuerpo.",
+    "specs": {
+      "Dimensiones": "160 × 190 × 30 cm",
+      "Material": "Memory foam",
+      "Cubierta": "Bambú antibacterial",
+      "Garantía": "10 años"
+    },
+    "featured": true,
+    "stock": 6,
+    "active": true
+  }
+]

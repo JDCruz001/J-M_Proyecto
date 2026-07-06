@@ -1,0 +1,145 @@
+/* sections.css — Home sections: promos, news, instagram, contact, footer | J&M Muebles */
+
+/* ── Promo Band ── */
+#promo-band{
+  background:var(--charcoal);padding:1.1rem 0;overflow:hidden;
+  display:flex;align-items:center
+}
+.promo-track{
+  display:flex;gap:4rem;align-items:center;
+  animation:scrollBand 22s linear infinite;white-space:nowrap;
+  padding-left:2rem
+}
+.promo-track:hover{animation-play-state:paused}
+@keyframes scrollBand{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.promo-item{display:flex;align-items:center;gap:12px;color:var(--gold-light);font-size:13px;letter-spacing:.05em}
+.promo-dot{width:4px;height:4px;background:var(--gold);border-radius:50%;flex-shrink:0}
+
+/* ── Promo Cards ── */
+.promos-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.promo-hero{grid-column:1/-1}
+.promo-card{
+  border-radius:var(--r-lg);overflow:hidden;position:relative;
+  cursor:pointer;transition:transform var(--tr-slow)
+}
+.promo-card:hover{transform:scale(1.015)}
+.promo-card-inner{
+  width:100%;display:flex;align-items:center;
+  padding:2.5rem 2.8rem;position:relative;overflow:hidden;
+  min-height:200px
+}
+.promo-hero .promo-card-inner{min-height:240px}
+.promo-bg-img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transition:transform var(--tr-slow)
+}
+.promo-card:hover .promo-bg-img{transform:scale(1.04)}
+.promo-overlay{position:absolute;inset:0}
+.promo-overlay-dark{background:linear-gradient(to right,rgba(28,28,26,.72) 0%,rgba(28,28,26,.3) 100%)}
+.promo-overlay-gold{background:linear-gradient(to right,rgba(28,28,26,.6) 0%,transparent 100%)}
+.promo-text{position:relative;z-index:1;color:#fff}
+.promo-label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:.5rem}
+.promo-title-card{font-family:var(--font-display);font-size:30px;font-weight:300;line-height:1.2;margin-bottom:.5rem}
+.promo-hero .promo-title-card{font-size:40px}
+.promo-sub{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:1.2rem}
+.promo-cta{
+  display:inline-flex;align-items:center;gap:6px;padding:8px 20px;
+  background:var(--gold);color:#fff;border-radius:2px;
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:background var(--tr)
+}
+.promo-cta:hover{background:var(--gold-light);color:var(--charcoal)}
+.promo-big-num{
+  position:absolute;right:2rem;bottom:-10px;
+  font-family:var(--font-display);font-size:120px;font-weight:300;
+  color:rgba(255,255,255,.07);line-height:1;pointer-events:none
+}
+
+/* ── News ── */
+.news-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.4rem}
+.news-card{
+  border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--border);
+  background:#fff;transition:box-shadow var(--tr-slow);cursor:pointer
+}
+.news-card:hover{box-shadow:var(--shadow-card)}
+.news-img-wrap{position:relative;overflow:hidden}
+.news-img-wrap img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform var(--tr-slow)}
+.news-card:first-child .news-img-wrap img{aspect-ratio:16/8}
+.news-card:hover .news-img-wrap img{transform:scale(1.04)}
+.news-img-emoji{
+  aspect-ratio:16/9;display:flex;align-items:center;
+  justify-content:center;font-size:60px
+}
+.news-card:first-child .news-img-emoji{aspect-ratio:16/8;font-size:80px}
+.news-body{padding:1.4rem}
+.news-meta{display:flex;gap:10px;align-items:center;font-size:11px;letter-spacing:.08em;color:var(--olive);margin-bottom:9px;text-transform:uppercase}
+.news-title{font-family:var(--font-display);font-size:21px;font-weight:400;line-height:1.3;color:var(--charcoal);margin-bottom:7px}
+.news-excerpt{font-size:13px;color:var(--charcoal-light);line-height:1.6}
+
+/* ── Instagram ── */
+#instagram{background:var(--cream)}
+.instagram-header-row{display:flex;align-items:center;justify-content:space-between;max-width:900px;margin:0 auto 2rem}
+.ig-handle{font-family:var(--font-display);font-size:18px;font-weight:400;color:var(--olive)}
+.ig-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;border-radius:var(--r-lg);overflow:hidden}
+.ig-post{
+  aspect-ratio:1;position:relative;overflow:hidden;cursor:pointer
+}
+.ig-post img{width:100%;height:100%;object-fit:cover;transition:transform var(--tr-slow)}
+.ig-post:hover img{transform:scale(1.06)}
+.ig-post-emoji{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:38px}
+.ig-overlay{
+  position:absolute;inset:0;background:rgba(28,28,26,.52);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  opacity:0;transition:opacity var(--tr-slow);color:#fff
+}
+.ig-post:hover .ig-overlay{opacity:1}
+.ig-overlay span{font-size:12px;letter-spacing:.06em}
+.ig-follow-btn{display:flex;align-items:center;gap:8px;margin:2rem auto 0;padding:10px 28px;border:1px solid var(--charcoal);border-radius:2px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:all var(--tr);cursor:pointer}
+.ig-follow-btn:hover{background:var(--charcoal);color:#fff}
+
+/* ── Contact ── */
+#contact{background:var(--charcoal);color:var(--cream)}
+#contact .section-title{color:var(--cream)}
+#contact .section-tag{color:var(--gold-light)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.contact-info-title{font-family:var(--font-display);font-size:26px;font-weight:300;color:var(--gold-light);margin-bottom:1.5rem}
+.contact-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:1.4rem}
+.c-icon{
+  width:40px;height:40px;border:1px solid rgba(255,255,255,.15);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:16px;
+  flex-shrink:0;color:var(--gold-light)
+}
+.c-text{font-size:14px;color:rgba(245,240,232,.72)}
+.c-text strong{color:var(--cream);font-weight:500;display:block;margin-bottom:2px}
+.contact-form{display:flex;flex-direction:column;gap:13px}
+.cf-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.cf-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:5px}
+.cf-field input,.cf-field textarea,.cf-field select{
+  width:100%;padding:11px 15px;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);border-radius:var(--r);
+  color:var(--cream);font-size:14px;outline:none;transition:border-color var(--tr)
+}
+.cf-field input:focus,.cf-field textarea:focus{border-color:var(--gold)}
+.cf-field textarea{min-height:100px;resize:vertical}
+.cf-field select option{background:var(--charcoal)}
+
+/* ── Footer ── */
+footer{background:#111110;color:rgba(245,240,232,.45);padding:3rem 5rem}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-brand{font-family:var(--font-display);font-size:30px;font-weight:300;color:var(--cream);margin-bottom:.75rem}
+.footer-brand span{color:var(--gold)}
+.footer-tagline{font-size:13px;line-height:1.6;max-width:220px;margin-bottom:1.2rem}
+.footer-social{display:flex;gap:10px}
+.f-social-btn{
+  width:34px;height:34px;border:1px solid rgba(255,255,255,.15);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:15px;
+  transition:all var(--tr);cursor:pointer
+}
+.f-social-btn:hover{border-color:var(--gold);color:var(--gold-light)}
+.footer-col h4{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);margin-bottom:1rem;font-weight:500}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:8px}
+.footer-col ul li a{font-size:13px;transition:color var(--tr)}
+.footer-col ul li a:hover{color:var(--gold-light)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:2rem;border-top:1px solid rgba(255,255,255,.07)}
+.footer-legal{display:flex;gap:1.5rem;font-size:12px}
+.footer-legal a:hover{color:var(--gold-light)}

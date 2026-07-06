@@ -1,0 +1,34 @@
+/* checkout.css | J&M Muebles */
+#page-checkout{background:var(--warm-white)}
+.checkout-wrap{max-width:1100px;margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1.3fr .9fr;gap:3rem;align-items:start}
+.checkout-section h2{font-family:var(--font-display);font-size:26px;font-weight:300;margin-bottom:1.4rem}
+.checkout-form{display:flex;flex-direction:column;gap:12px}
+.chk-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chk-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);display:block;margin-bottom:4px}
+.chk-field input,.chk-field select{width:100%;padding:11px 14px;border:1px solid var(--border-strong);border-radius:var(--r);font-size:14px;background:#fff;outline:none;transition:border-color var(--tr)}
+.chk-field input:focus{border-color:var(--gold)}
+.payment-list{display:flex;flex-direction:column;gap:9px;margin-bottom:1.5rem}
+.payment-opt{
+  display:flex;align-items:center;gap:12px;padding:13px;
+  border:1px solid var(--border);border-radius:var(--r);cursor:pointer;transition:all var(--tr);background:#fff
+}
+.payment-opt.selected{border-color:var(--charcoal);background:var(--cream)}
+.payment-opt label{cursor:pointer;font-size:14px}
+.stripe-fields{display:flex;flex-direction:column;gap:12px}
+.sf-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);display:block;margin-bottom:4px}
+.sf-field input{width:100%;padding:11px 14px;border:1px solid var(--border-strong);border-radius:var(--r);font-size:14px;outline:none}
+.sf-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* Order summary */
+.order-summary-box{background:var(--cream);border-radius:var(--r-lg);padding:1.8rem;position:sticky;top:calc(var(--nav-height) + 1.5rem)}
+.order-summary-box h3{font-family:var(--font-display);font-size:22px;font-weight:400;margin-bottom:1.4rem}
+.order-item{display:flex;gap:11px;align-items:center;margin-bottom:.9rem;padding-bottom:.9rem;border-bottom:1px solid var(--border)}
+.order-item:last-of-type{border-bottom:none}
+.oi-img{width:54px;height:54px;background:#fff;border-radius:var(--r);display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0;overflow:hidden}
+.oi-img img{width:100%;height:100%;object-fit:cover}
+.oi-name{font-size:14px;font-weight:500}
+.oi-qty{font-size:12px;color:var(--olive)}
+.oi-price{margin-left:auto;font-family:var(--font-display);font-size:16px;flex-shrink:0}
+.summary-line{display:flex;justify-content:space-between;margin-bottom:7px;font-size:14px;color:var(--charcoal-light)}
+.summary-total{display:flex;justify-content:space-between;font-family:var(--font-display);font-size:22px;font-weight:500;margin-top:10px;padding-top:10px;border-top:1px solid var(--border)}
+.checkout-trust{font-size:11px;color:var(--olive);margin-top:1rem;line-height:1.6}

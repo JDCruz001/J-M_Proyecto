@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="J&M Muebles y Ambientes — Muebles diseñados para ti. Bogotá, Colombia.">
+  <title>J&M Muebles — Ambientes Diseñados Para Ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/modals.css">
+  <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="toast-container"></div>
+  <div id="nav-container"></div>
+  <div id="cart-overlay" onclick="Cart.close()"></div>
+  <div id="cart-drawer">
+    <div class="cart-header">
+      <h3>Mi Carrito</h3>
+      <button class="cart-close-btn" onclick="Cart.close()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items-list"></div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total-line"><span>Subtotal</span><span id="cart-subtotal">$0</span></div>
+      <div class="cart-total-line"><span>Envío</span><span>Gratis</span></div>
+      <div class="cart-total-line total"><span>Total</span><span id="cart-total">$0</span></div>
+      <button class="btn-checkout" onclick="App.showPage('checkout');Cart.close()">Proceder al pago</button>
+      <button class="btn-stripe"  onclick="Payments.stripe()">💳 Pagar con Stripe</button>
+      <button class="btn-paypal"  onclick="Payments.paypal()">💙 Pagar con PayPal</button>
+    </div>
+  </div>
+  <div id="modal-overlay" onclick="Modal.closeOnOverlay(event)">
+    <div class="modal" id="modal-content" onclick="event.stopPropagation()"></div>
+  </div>
+  <div id="page-home"     class="page active"></div>
+  <div id="page-catalog"  class="page"></div>
+  <div id="page-checkout" class="page"></div>
+  <div id="page-admin"    class="page"></div>
+  <script src="js/utils.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/payments.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/render.nav.js"></script>
+  <script src="js/render.home.js"></script>
+  <script src="js/render.catalog.js"></script>
+  <script src="js/render.checkout.js"></script>
+  <script src="js/render.admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

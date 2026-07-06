@@ -1,0 +1,49 @@
+/* responsive.css | J&M Muebles */
+@media(max-width:1100px){
+  .section,.section-sm{padding:4.5rem 3rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .admin-layout{grid-template-columns:200px 1fr}
+}
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr}
+  .hero-image{display:none}
+  .news-grid{grid-template-columns:1fr 1fr}
+  .news-grid .news-card:first-child{grid-column:1/-1}
+  .ig-grid{grid-template-columns:repeat(4,1fr)}
+  .ig-grid .ig-post:nth-child(n+5){display:none}
+  .contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  .promos-grid{grid-template-columns:1fr}
+  .promo-hero{grid-column:1}
+  .checkout-wrap{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  :root{--nav-height:60px}
+  .section,.section-sm{padding:3rem 1.5rem}
+  .nav-links{display:none}
+  .nav-hamburger{display:flex}
+  .products-grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+  .news-grid{grid-template-columns:1fr}
+  .ig-grid{grid-template-columns:repeat(3,1fr)}
+  .ig-grid .ig-post:nth-child(n+4){display:none}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-bottom{flex-direction:column;gap:1rem;text-align:center}
+  #cart-drawer{width:100vw;right:-100vw}
+  #cart-drawer.open{right:0}
+  .modal-product-grid{grid-template-columns:1fr}
+  .admin-layout{grid-template-columns:1fr}
+  .admin-sidebar{display:none}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .admin-content{padding:1.5rem}
+  .checkout-wrap{padding:1.5rem 1rem}
+}
+@media(max-width:500px){
+  .hero-content{padding:3rem 1.5rem}
+  .hero-ctas{flex-direction:column}
+  .hero-stats{gap:1.5rem}
+  .products-grid{grid-template-columns:1fr 1fr;gap:.75rem}
+  .stats-grid{grid-template-columns:1fr}
+  footer{padding:2rem 1.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  .promo-big-num{font-size:80px}
+}

@@ -1,0 +1,27 @@
+/* variables.css — Design tokens | J&M Muebles */
+:root {
+  --cream:          #F5F0E8;
+  --warm-white:     #FDFAF5;
+  --charcoal:       #1C1C1A;
+  --charcoal-light: #3A3A36;
+  --olive:          #6B6B45;
+  --olive-light:    #9B9B6A;
+  --gold:           #C4973A;
+  --gold-light:     #E8C87A;
+  --gold-pale:      #FBF4E3;
+  --terracotta:     #A0522D;
+  --sage:           #7A8B6F;
+  --border:         rgba(28,28,26,0.12);
+  --border-strong:  rgba(28,28,26,0.25);
+  --shadow-soft:    0 2px 20px rgba(28,28,26,0.06);
+  --shadow-card:    0 4px 40px rgba(28,28,26,0.10);
+  --shadow-modal:   0 20px 80px rgba(0,0,0,0.22);
+  --font-display:   'Cormorant Garamond', Georgia, serif;
+  --font-body:      'DM Sans', system-ui, sans-serif;
+  --nav-height:     70px;
+  --r:  4px;
+  --r-lg: 10px;
+  --r-xl: 18px;
+  --tr: 0.2s ease;
+  --tr-slow: 0.35s ease;
+}

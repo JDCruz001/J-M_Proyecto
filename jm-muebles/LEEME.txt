@@ -1,0 +1,51 @@
+═══════════════════════════════════════════════════
+  J&M Muebles — Instrucciones de instalación
+═══════════════════════════════════════════════════
+
+REQUISITOS:
+  • Node.js instalado (https://nodejs.org)
+  • Verificar: abrir CMD y escribir "node -v"
+
+PASOS PARA INICIAR (solo seguir una vez):
+──────────────────────────────────────────
+1. Abrir CMD o PowerShell en esta carpeta
+   (Shift + clic derecho → "Abrir ventana de PowerShell aquí")
+
+2. Instalar dependencias (SOLO la primera vez):
+   > npm install
+
+3. Iniciar el servidor:
+   > node server
+
+4. Abrir en el navegador:
+   http://localhost:3000
+
+PARA DETENER EL SERVIDOR:
+   Presionar Ctrl + C en la ventana CMD
+
+═══════════════════════════════════════════════════
+CREDENCIALES ADMINISTRADOR (demo):
+  Usuario:    admin
+  Contraseña: admin123
+═══════════════════════════════════════════════════
+
+ESTRUCTURA DE ARCHIVOS:
+  index.html          → Página principal
+  server.js           → Servidor Node.js
+  package.json        → Dependencias
+  css/                → Estilos separados por módulo
+  js/                 → Lógica separada por módulo
+  data/               → Datos en JSON (editar aquí)
+    products.json     → Catálogo de productos
+    promotions.json   → Promociones del día
+    news.json         → Noticias
+    menu.json         → Menú de navegación
+    users.json        → Base de datos de clientes
+    orders.json       → Pedidos
+  assets/img/         → Imágenes del sitio
+
+PARA AGREGAR IMÁGENES:
+  Copiar imágenes a assets/img/
+  Editar data/products.json y cambiar el campo "image"
+  Ejemplo: "image": "assets/img/mi-sofa.jpg"
+═══════════════════════════════════════════════════

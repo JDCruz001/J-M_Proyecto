@@ -1,0 +1,42 @@
+/* cart.css — Cart drawer & checkout | J&M Muebles */
+#cart-overlay{position:fixed;inset:0;background:rgba(28,28,26,.45);z-index:1999;display:none;opacity:0;transition:opacity var(--tr-slow)}
+#cart-overlay.visible{display:block;opacity:1}
+#cart-drawer{
+  position:fixed;top:0;right:-430px;width:420px;height:100vh;
+  background:var(--warm-white);box-shadow:-4px 0 40px rgba(28,28,26,.1);
+  z-index:2000;transition:right var(--tr-slow);display:flex;flex-direction:column
+}
+#cart-drawer.open{right:0}
+.cart-header{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 2rem;border-bottom:1px solid var(--border)}
+.cart-header h3{font-family:var(--font-display);font-size:22px;font-weight:400}
+.cart-close-btn{width:32px;height:32px;border-radius:50%;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:18px;transition:all var(--tr)}
+.cart-close-btn:hover{border-color:var(--charcoal)}
+.cart-items{flex:1;overflow-y:auto;padding:1.5rem 2rem}
+.cart-empty-msg{text-align:center;padding:3rem;font-size:14px;color:var(--charcoal-light)}
+.cart-empty-msg .ce-icon{font-size:56px;margin-bottom:1rem}
+.cart-item{display:flex;gap:.9rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--border)}
+.ci-img{
+  width:68px;height:68px;background:var(--cream);border-radius:var(--r);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden
+}
+.ci-img img{width:100%;height:100%;object-fit:cover}
+.ci-img span{font-size:30px}
+.ci-info{flex:1}
+.ci-name{font-family:var(--font-display);font-size:17px;font-weight:400}
+.ci-sub{font-size:12px;color:var(--olive);margin-top:1px}
+.ci-qty{display:flex;align-items:center;gap:8px;margin-top:7px}
+.qty-btn{width:26px;height:26px;border:1px solid var(--border-strong);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;transition:all var(--tr)}
+.qty-btn:hover{border-color:var(--charcoal)}
+.qty-num{font-size:14px;min-width:18px;text-align:center}
+.ci-price{font-family:var(--font-display);font-size:18px;font-weight:500;flex-shrink:0}
+.ci-remove{display:block;font-size:16px;color:var(--olive-light);transition:color var(--tr);margin-top:6px;text-align:right}
+.ci-remove:hover{color:var(--terracotta)}
+.cart-footer{padding:1.5rem 2rem;border-top:1px solid var(--border)}
+.cart-total-line{display:flex;justify-content:space-between;margin-bottom:.6rem;font-size:14px;color:var(--charcoal-light)}
+.cart-total-line.total{font-family:var(--font-display);font-size:22px;color:var(--charcoal);font-weight:500;padding-top:.6rem;border-top:1px solid var(--border);margin:0 0 1.4rem}
+.btn-checkout{width:100%;padding:14px;background:var(--charcoal);color:#fff;border-radius:var(--r);font-size:13px;letter-spacing:.1em;text-transform:uppercase;transition:background var(--tr);margin-bottom:8px}
+.btn-checkout:hover{background:var(--charcoal-light)}
+.btn-stripe{width:100%;padding:12px;background:#635bff;color:#fff;border-radius:var(--r);font-size:13px;display:flex;align-items:center;justify-content:center;gap:8px;transition:background var(--tr);margin-bottom:8px}
+.btn-stripe:hover{background:#4f46e5}
+.btn-paypal{width:100%;padding:12px;background:#003087;color:#fff;border-radius:var(--r);font-size:13px;display:flex;align-items:center;justify-content:center;gap:8px;transition:background var(--tr)}
+.btn-paypal:hover{background:#002065}

@@ -1,0 +1,47 @@
+/* admin.css — Admin panel | J&M Muebles */
+#page-admin{background:#F4F3EF}
+.admin-layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.admin-sidebar{background:var(--charcoal);color:var(--cream);padding:2rem 0;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow-y:auto}
+.admin-brand{padding:0 1.5rem 1.8rem;border-bottom:1px solid rgba(255,255,255,.07);margin-bottom:1.3rem}
+.admin-brand h2{font-family:var(--font-display);font-size:22px;font-weight:400;color:var(--gold-light)}
+.admin-brand p{font-size:11px;color:rgba(245,240,232,.35);margin-top:3px}
+.admin-nav-item{
+  display:flex;align-items:center;gap:12px;padding:11px 1.5rem;cursor:pointer;
+  font-size:13px;letter-spacing:.04em;color:rgba(245,240,232,.55);
+  transition:all var(--tr);border-left:2px solid transparent
+}
+.admin-nav-item .a-icon{font-size:16px;width:20px;text-align:center}
+.admin-nav-item:hover{color:var(--cream);background:rgba(255,255,255,.04)}
+.admin-nav-item.active{color:var(--gold-light);background:rgba(196,151,58,.1);border-left-color:var(--gold)}
+.admin-sidebar-footer{margin-top:auto;padding:1.5rem}
+.admin-logout{display:flex;align-items:center;gap:10px;font-size:13px;color:rgba(245,240,232,.35);cursor:pointer;transition:color var(--tr)}
+.admin-logout:hover{color:var(--cream)}
+.admin-content{padding:2.5rem 3rem;overflow-y:auto}
+.admin-topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
+.admin-topbar h1{font-family:var(--font-display);font-size:30px;font-weight:300}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-bottom:2rem}
+.stat-card{background:#fff;border-radius:var(--r-lg);padding:1.4rem;border:1px solid var(--border)}
+.stat-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:.9rem}
+.stat-num{font-family:var(--font-display);font-size:28px;font-weight:500;color:var(--charcoal)}
+.stat-label{font-size:12px;color:var(--olive);margin-top:2px}
+.stat-change{font-size:12px;margin-top:7px;display:flex;align-items:center;gap:4px}
+.stat-up{color:var(--sage)}
+.stat-down{color:var(--terracotta)}
+.admin-card{background:#fff;border-radius:var(--r-lg);border:1px solid var(--border);overflow:hidden;margin-bottom:1.8rem}
+.admin-card-header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 1.5rem;border-bottom:1px solid var(--border)}
+.admin-card-header h3{font-family:var(--font-display);font-size:20px;font-weight:400}
+.btn-add{padding:8px 18px;background:var(--charcoal);color:#fff;border-radius:var(--r);font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:background var(--tr)}
+.btn-add:hover{background:var(--charcoal-light)}
+.admin-table{width:100%;border-collapse:collapse}
+.admin-table th{text-align:left;padding:9px 15px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);background:var(--cream);font-weight:500}
+.admin-table td{padding:11px 15px;font-size:13px;border-bottom:1px solid var(--border);vertical-align:middle}
+.admin-table tr:last-child td{border-bottom:none}
+.admin-table tr:hover td{background:#FAFAF7}
+.tbl-actions{display:flex;gap:7px}
+.tbl-btn{padding:5px 12px;border:1px solid var(--border);border-radius:var(--r);font-size:11px;transition:all var(--tr);cursor:pointer}
+.tbl-btn.edit:hover{border-color:var(--gold);color:var(--gold)}
+.tbl-btn.del:hover{border-color:var(--terracotta);color:var(--terracotta)}
+.tbl-thumb{width:40px;height:40px;border-radius:var(--r);object-fit:cover;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.admin-search-input{padding:7px 12px;border:1px solid var(--border-strong);border-radius:var(--r);font-size:13px;outline:none;width:200px}
+.admin-search-input:focus{border-color:var(--gold)}
+.user-avatar{width:34px;height:34px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;color:var(--charcoal);flex-shrink:0}

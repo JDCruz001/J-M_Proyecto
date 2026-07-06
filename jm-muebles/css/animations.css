@@ -1,0 +1,16 @@
+/* animations.css | J&M Muebles */
+@keyframes fadeInUp   {from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn     {from{opacity:0}to{opacity:1}}
+@keyframes scaleIn    {from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}
+@keyframes spin       {to{transform:rotate(360deg)}}
+@keyframes pulse      {0%,100%{opacity:1}50%{opacity:.5}}
+
+.anim-fade-up  {animation:fadeInUp .55s ease forwards}
+.anim-fade     {animation:fadeIn .4s ease forwards}
+.anim-scale-in {animation:scaleIn .3s ease forwards}
+.d1{animation-delay:.1s;opacity:0;animation-fill-mode:forwards}
+.d2{animation-delay:.2s;opacity:0;animation-fill-mode:forwards}
+.d3{animation-delay:.3s;opacity:0;animation-fill-mode:forwards}
+.d4{animation-delay:.4s;opacity:0;animation-fill-mode:forwards}
+
+.spinner{width:20px;height:20px;border:2px solid var(--border);border-top-color:var(--gold);border-radius:50%;animation:spin .8s linear infinite}

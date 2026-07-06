@@ -1,0 +1,15 @@
+{
+  "name": "jm-muebles",
+  "version": "1.0.0",
+  "description": "J&M Muebles y Ambientes — Sitio web de marketing y ventas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  },
+  "author": "J&M Muebles",
+  "license": "MIT"
+}

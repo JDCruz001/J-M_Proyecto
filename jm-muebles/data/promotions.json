@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "title": "Colchones con 30% de descuento",
+    "subtitle": "Solo esta semana — Hasta agotar stock",
+    "discount": "30%",
+    "category": "colchones",
+    "image": "assets/img/promo-colchones.jpg",
+    "color": "dark",
+    "active": true,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Sofás de diseño desde $1.2M",
+    "subtitle": "Nueva colección 2025",
+    "discount": "NUEVO",
+    "category": "sofas",
+    "image": "assets/img/promo-sofas.jpg",
+    "color": "gold",
+    "active": true,
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Envío gratis en toda la tienda",
+    "subtitle": "Por tiempo limitado — Bogotá y área metro",
+    "discount": "FREE",
+    "category": "todos",
+    "image": "assets/img/promo-envio.jpg",
+    "color": "sage",
+    "active": true,
+    "featured": false
+  }
+]

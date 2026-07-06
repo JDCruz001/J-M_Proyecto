@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Nueva colección de sofás diseño colombiano 2025",
+    "date": "01 Jun 2025",
+    "tag": "Novedades",
+    "excerpt": "Presentamos nuestra nueva colección de sofás diseñados por artesanos colombianos con materiales 100% locales y sostenibles.",
+    "emoji": "🛋️",
+    "image": "assets/img/news-sofas.jpg",
+    "bg": "#F0EBE1",
+    "featured": true,
+    "active": true
+  },
+  {
+    "id": 2,
+    "title": "Tips para decorar tu sala con poco presupuesto",
+    "date": "28 May 2025",
+    "tag": "Consejos",
+    "excerpt": "Descubre cómo transformar tu sala con muebles accesibles y tips de decoración de nuestros expertos.",
+    "emoji": "🏠",
+    "image": "assets/img/news-decor.jpg",
+    "bg": "#E8F0E8",
+    "featured": false,
+    "active": true
+  },
+  {
+    "id": 3,
+    "title": "Nuevo punto de venta en Usme, Bogotá",
+    "date": "20 May 2025",
+    "tag": "Noticias",
+    "excerpt": "J&M Muebles continúa su expansión en Bogotá con una nueva tienda de 800 m² en la localidad de Usme.",
+    "emoji": "🏪",
+    "image": "assets/img/news-tienda.jpg",
+    "bg": "#E8EDF5",
+    "featured": false,
+    "active": true
+  }
+]

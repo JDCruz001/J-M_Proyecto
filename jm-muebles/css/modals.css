@@ -1,0 +1,78 @@
+/* modals.css — Modal dialogs | J&M Muebles */
+#modal-overlay{
+  position:fixed;inset:0;background:rgba(28,28,26,.6);z-index:3000;
+  display:none;align-items:center;justify-content:center;padding:2rem
+}
+#modal-overlay.open{display:flex}
+.modal{
+  background:var(--warm-white);border-radius:var(--r-lg);width:100%;
+  max-width:720px;max-height:90vh;overflow-y:auto;box-shadow:var(--shadow-modal);
+  animation:modalIn .25s ease
+}
+@keyframes modalIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.modal-sm{max-width:460px}
+.modal-header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1.4rem 2rem;border-bottom:1px solid var(--border);
+  position:sticky;top:0;background:var(--warm-white);z-index:1
+}
+.modal-header h3{font-family:var(--font-display);font-size:24px;font-weight:400}
+.modal-close{
+  width:32px;height:32px;border-radius:50%;border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;font-size:18px;
+  transition:all var(--tr);flex-shrink:0
+}
+.modal-close:hover{border-color:var(--charcoal)}
+.modal-body{padding:2rem}
+
+/* Product detail modal */
+.modal-product-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.modal-product-img{
+  aspect-ratio:1;background:var(--cream);border-radius:var(--r);
+  overflow:hidden;display:flex;align-items:center;justify-content:center
+}
+.modal-product-img img{width:100%;height:100%;object-fit:cover}
+.modal-product-img span{font-size:110px;filter:drop-shadow(2px 4px 14px rgba(0,0,0,.1))}
+.mpi-category{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--olive);margin-bottom:.5rem}
+.mpi-name{font-family:var(--font-display);font-size:30px;font-weight:400;line-height:1.15;margin-bottom:.5rem}
+.mpi-price{font-family:var(--font-display);font-size:32px;font-weight:500;color:var(--charcoal);margin-bottom:1.3rem}
+.mpi-price-old{font-size:17px;text-decoration:line-through;color:var(--olive-light);margin-left:8px}
+.mpi-desc{font-size:14px;color:var(--charcoal-light);line-height:1.7;margin-bottom:1.3rem}
+.modal-specs h4{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin-bottom:.7rem}
+.spec-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--border);font-size:13px}
+.spec-row:last-child{border:none}
+.spec-label{color:var(--charcoal-light)}
+.mpi-stock{font-size:12px;color:var(--sage);margin:1rem 0}
+.mpi-actions{display:flex;gap:10px;margin-top:.5rem}
+
+/* Login modal */
+.login-logo{text-align:center;margin-bottom:1.8rem}
+.login-logo h2{font-family:var(--font-display);font-size:34px;font-weight:300}
+.login-logo h2 span{color:var(--gold)}
+.login-logo p{font-size:14px;color:var(--olive);margin-top:5px}
+.login-tabs{display:flex;border-bottom:1px solid var(--border);margin-bottom:1.8rem}
+.login-tab{flex:1;padding:10px;text-align:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:all var(--tr);border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--charcoal-light)}
+.login-tab.active{border-color:var(--charcoal);color:var(--charcoal)}
+.login-form{display:flex;flex-direction:column;gap:13px}
+.lf-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);display:block;margin-bottom:4px}
+.lf-field input{width:100%;padding:11px 14px;border:1px solid var(--border-strong);border-radius:var(--r);font-size:14px;outline:none;transition:border-color var(--tr)}
+.lf-field input:focus{border-color:var(--gold)}
+.login-hint{font-size:12px;color:var(--olive-light);margin-top:3px}
+.btn-login-full{padding:13px;background:var(--charcoal);color:#fff;border-radius:var(--r);font-size:13px;letter-spacing:.1em;text-transform:uppercase;transition:background var(--tr);width:100%}
+.btn-login-full:hover{background:var(--charcoal-light)}
+.login-or{text-align:center;font-size:12px;color:var(--olive-light);margin:4px 0}
+.btn-guest{padding:11px;border:1px solid var(--border-strong);border-radius:var(--r);font-size:13px;color:var(--charcoal);width:100%;transition:all var(--tr)}
+.btn-guest:hover{border-color:var(--charcoal)}
+.login-demo{text-align:center;font-size:12px;color:var(--olive-light);margin-top:6px}
+
+/* Edit form */
+.edit-form{display:flex;flex-direction:column;gap:14px}
+.ef-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ef-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);display:block;margin-bottom:4px}
+.ef-field input,.ef-field select,.ef-field textarea{
+  width:100%;padding:10px 14px;border:1px solid var(--border-strong);
+  border-radius:var(--r);font-size:14px;outline:none;transition:border-color var(--tr)
+}
+.ef-field input:focus,.ef-field select:focus,.ef-field textarea:focus{border-color:var(--gold)}
+.ef-field textarea{min-height:80px;resize:vertical}
+.modal-form-actions{display:flex;gap:12px;margin-top:1.4rem}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "JM-001",
+    "client": "Carlos Rodríguez",
+    "email": "carlos@email.com",
+    "date": "2025-06-01",
+    "total": 1850000,
+    "items": 1,
+    "status": "entregado",
+    "address": "Calle 45 #12-34, Bogotá"
+  },
+  {
+    "id": "JM-002",
+    "client": "Laura Martínez",
+    "email": "laura@email.com",
+    "date": "2025-06-02",
+    "total": 2230000,
+    "items": 2,
+    "status": "en camino",
+    "address": "Av. 68 #23-10, Bogotá"
+  },
+  {
+    "id": "JM-003",
+    "client": "María González",
+    "email": "maria@email.com",
+    "date": "2025-06-03",
+    "total": 980000,
+    "items": 1,
+    "status": "preparando",
+    "address": "Calle 72 #5-21, Bogotá"
+  },
+  {
+    "id": "JM-004",
+    "client": "Andrés Pérez",
+    "email": "andres@email.com",
+    "date": "2025-06-04",
+    "total": 395000,
+    "items": 1,
+    "status": "pendiente",
+    "address": "Carrera 15 #90-45, Bogotá"
+  }
+]

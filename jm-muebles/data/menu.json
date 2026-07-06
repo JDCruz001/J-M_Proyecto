@@ -1,0 +1,70 @@
+{
+  "items": [
+    {
+      "id": "catalogo",
+      "label": "Catálogo",
+      "type": "mega",
+      "columns": [
+        {
+          "heading": "Salas",
+          "links": [
+            { "label": "Sofás",           "icon": "🛋️", "sub": "Desde $1.1M", "page": "catalog", "filter": "sofas" },
+            { "label": "Sillas de sala",  "icon": "🪑", "sub": "Desde $280K",  "page": "catalog", "filter": "sillas" },
+            { "label": "Mesas de centro", "icon": "🪵", "sub": "Desde $280K",  "page": "catalog", "filter": "mesas" }
+          ]
+        },
+        {
+          "heading": "Dormitorios",
+          "links": [
+            { "label": "Camas",      "icon": "🛌", "sub": "Desde $900K",  "page": "catalog", "filter": "camas" },
+            { "label": "Colchones",  "icon": "💤", "sub": "Desde $750K",  "page": "catalog", "filter": "colchones" },
+            { "label": "Closets",    "icon": "🚪", "sub": "A pedido",     "page": "catalog", "filter": "closets" }
+          ]
+        },
+        {
+          "heading": "Oficina y más",
+          "links": [
+            { "label": "Escritorios",   "icon": "🖥️", "sub": "Desde $380K",  "page": "catalog", "filter": "escritorios" },
+            { "label": "Estanterías",   "icon": "📚", "sub": "Desde $250K",  "page": "catalog", "filter": "estanterias" },
+            { "label": "Mesas comedor", "icon": "🍽️", "sub": "Desde $680K",  "page": "catalog", "filter": "mesas" }
+          ]
+        }
+      ],
+      "banner": {
+        "text": "🏷️ Hasta <strong>30% OFF</strong> en colchones esta semana",
+        "cta": "Ver oferta"
+      }
+    },
+    {
+      "id": "promociones",
+      "label": "Promociones",
+      "type": "link",
+      "action": "scrollTo",
+      "target": "promos-section"
+    },
+    {
+      "id": "noticias",
+      "label": "Noticias",
+      "type": "link",
+      "action": "scrollTo",
+      "target": "news-section"
+    },
+    {
+      "id": "nosotros",
+      "label": "Nosotros",
+      "type": "dropdown",
+      "links": [
+        { "label": "Nuestra historia",  "icon": "📖", "action": "scrollTo", "target": "contact" },
+        { "label": "Tiendas",           "icon": "📍", "action": "scrollTo", "target": "contact" },
+        { "label": "Trabaja con nosotros","icon": "💼","action": "scrollTo", "target": "contact" }
+      ]
+    },
+    {
+      "id": "contacto",
+      "label": "Contacto",
+      "type": "link",
+      "action": "scrollTo",
+      "target": "contact"
+    }
+  ]
+}
